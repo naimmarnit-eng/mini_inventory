@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1779254455469,
+      "tag": "0000_clumsy_silver_fox",
+      "breakpoints": true
+    }
+  ]
+}
